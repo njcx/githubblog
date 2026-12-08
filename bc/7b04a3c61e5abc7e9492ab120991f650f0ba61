@@ -1,0 +1,24 @@
+content/N12packetpfringmd.md
+  h_df2ebcf7615d4f 9
+content/N2hyperscan.md
+  h_df2ebcf7615d4f 9
+content/P6kmeans.md
+  h_df2ebcf7615d4f 9
+content/P7dbscan.md
+  h_df2ebcf7615d4f 9
+content/R8K8s.md
+  h_df2ebcf7615d4f 9
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bc7b04a3c61e5abc7e9492ab120991f650f0ba61",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
