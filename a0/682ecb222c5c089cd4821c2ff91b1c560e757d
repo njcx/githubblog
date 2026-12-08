@@ -1,0 +1,16 @@
+content/S4Portal.md
+  h_df2ebcf7615d4f 34,56
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a0682ecb222c5c089cd4821c2ff91b1c560e757d",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
