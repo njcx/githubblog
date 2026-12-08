@@ -1,0 +1,16 @@
+content/O4linuxrootkit.md
+  h_df2ebcf7615d4f 68
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3c8ef95cac4dc730a3bf0a68532006dc920147fc",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
