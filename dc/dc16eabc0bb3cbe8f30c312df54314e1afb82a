@@ -1,0 +1,16 @@
+content/T10llm.md
+  h_df2ebcf7615d4f 16,18,28,32,36,40,44,48,52,66,70,74,78,92,96,111,123,180,202,230,238,244,255,259,275,281,289,309,321,330,364,371,380,394
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dcdc16eabc0bb3cbe8f30c312df54314e1afb82a",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
