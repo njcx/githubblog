@@ -1,0 +1,16 @@
+content/T3rootkits.md
+  h_df2ebcf7615d4f 262,265,296,330-402
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f9bb9f49247b199cc6c071d525ae8b5a64baa72f",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
