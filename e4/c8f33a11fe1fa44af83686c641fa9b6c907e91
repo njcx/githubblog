@@ -1,0 +1,14 @@
+content/T8bert.md
+  h_df2ebcf7615d4f 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e4c8f33a11fe1fa44af83686c641fa9b6c907e91",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
