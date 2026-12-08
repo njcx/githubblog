@@ -1,0 +1,16 @@
+content/T8bert.md
+  h_df2ebcf7615d4f 11,13,15,17-19,21-23,25-27,30,32-35,37-42,47,49,54,58-62,66,69
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "583c20003d9a373d59f5d4039f392348ce79c419",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
