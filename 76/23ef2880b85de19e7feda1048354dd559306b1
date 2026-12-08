@@ -1,0 +1,18 @@
+content/T12cc.md
+  h_df2ebcf7615d4f 9
+content/U1openclaw.md
+  h_df2ebcf7615d4f 9
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7623ef2880b85de19e7feda1048354dd559306b1",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
