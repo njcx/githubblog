@@ -1,0 +1,16 @@
+content/T7uwsgi.md
+  h_df2ebcf7615d4f 645
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "836d97a8c553022e8f6da887d5e371ea4903e9d8",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
