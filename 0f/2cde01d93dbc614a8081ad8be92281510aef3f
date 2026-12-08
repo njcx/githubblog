@@ -1,0 +1,28 @@
+content/J10port.md
+  h_df2ebcf7615d4f 9
+content/K1snort.md
+  h_df2ebcf7615d4f 9
+content/K3rootkit.md
+  h_df2ebcf7615d4f 9-10
+content/L6thinkphp.md
+  h_df2ebcf7615d4f 9
+content/L7djangoflask.md
+  h_df2ebcf7615d4f 9
+content/L8dzwp.md
+  h_df2ebcf7615d4f 9
+content/L9middleware.md
+  h_df2ebcf7615d4f 9
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0f2cde01d93dbc614a8081ad8be92281510aef3f",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
