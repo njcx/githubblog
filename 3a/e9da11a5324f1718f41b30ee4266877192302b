@@ -1,0 +1,14 @@
+content/S12falco.md
+  h_df2ebcf7615d4f 234-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3ae9da11a5324f1718f41b30ee4266877192302b",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
