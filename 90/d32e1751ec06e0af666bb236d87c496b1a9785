@@ -1,0 +1,16 @@
+content/U1openclaw.md
+  h_df2ebcf7615d4f 207,218
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "90d32e1751ec06e0af666bb236d87c496b1a9785",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
