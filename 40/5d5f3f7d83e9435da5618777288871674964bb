@@ -1,0 +1,16 @@
+content/T6tcpip.md
+  h_df2ebcf7615d4f 23,29,36,39,44,48,50-53,55,57-61,64,68,70,72-76,78,80-84,86,88-92,96-98,100-102,105-142,148,150-151,158-159
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "405d5f3f7d83e9435da5618777288871674964bb",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
