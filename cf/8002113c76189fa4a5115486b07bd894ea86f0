@@ -1,0 +1,14 @@
+content/T7uwsgi.md
+  h_df2ebcf7615d4f 378,391,414,450,475,522,552,604,649,668,695,730,773,806,848,880
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cf8002113c76189fa4a5115486b07bd894ea86f0",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
