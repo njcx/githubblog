@@ -1,0 +1,16 @@
+content/T2xdp.md
+  h_df2ebcf7615d4f 158,160
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c5580947cf87b8477f2114f685a74b50451b7b9",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
