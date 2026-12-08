@@ -1,0 +1,16 @@
+content/T6tcpip.md
+  h_df2ebcf7615d4f 82,90
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e139cc298de324349fedab00495152e1dd72ccdd",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
