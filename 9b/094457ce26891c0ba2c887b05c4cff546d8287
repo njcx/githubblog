@@ -1,0 +1,22 @@
+content/O4linuxrootkit.md
+  h_df2ebcf7615d4f 2-3
+content/T3rootkits.md
+  h_df2ebcf7615d4f 1-3
+content/T4gopacketdpdk.md
+  h_df2ebcf7615d4f 1
+content/T5packetbeatdpdk.md
+  h_df2ebcf7615d4f 1
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9b094457ce26891c0ba2c887b05c4cff546d8287",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
