@@ -1,0 +1,16 @@
+content/T10llm.md
+  h_df2ebcf7615d4f 12-378
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "93c44740c1f6a7235be7b10815fff0a8097b74b1",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
