@@ -1,0 +1,16 @@
+content/T4gopacketdpdk.md
+  h_df2ebcf7615d4f 98-225
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d8bfd76f3bc1be79e24a86993d106c2c5b4012d1",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
