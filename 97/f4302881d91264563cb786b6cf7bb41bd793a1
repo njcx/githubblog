@@ -1,0 +1,14 @@
+content/P4ddos.md
+  h_df2ebcf7615d4f 141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "97f4302881d91264563cb786b6cf7bb41bd793a1",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
