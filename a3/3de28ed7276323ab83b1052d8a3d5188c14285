@@ -1,0 +1,16 @@
+content/T9pii.md
+  h_df2ebcf7615d4f 1-36
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a33de28ed7276323ab83b1052d8a3d5188c14285",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
