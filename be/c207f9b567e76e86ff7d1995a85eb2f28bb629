@@ -1,0 +1,16 @@
+content/readmew.md
+  h_df2ebcf7615d4f 38,44-47,49-51,57-87,94-101,119-123,126,159,164,168,172,176,180,184,189,193,233
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bec207f9b567e76e86ff7d1995a85eb2f28bb629",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
