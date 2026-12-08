@@ -1,0 +1,30 @@
+content/M4icmp.md
+  h_df2ebcf7615d4f 2-3
+content/M5dns.md
+  h_df2ebcf7615d4f 2-3
+content/P4ddos.md
+  h_df2ebcf7615d4f 2-3
+content/P5CandC.md
+  h_df2ebcf7615d4f 2-3
+content/R1waf.md
+  h_df2ebcf7615d4f 2-3
+content/S12falco.md
+  h_df2ebcf7615d4f 2-3
+content/S6ebpf.md
+  h_df2ebcf7615d4f 2-3
+content/S9k8s.md
+  h_df2ebcf7615d4f 2-3
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "00c8991ca9309e9076e90d7fa86c8be79b2ccdec",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
