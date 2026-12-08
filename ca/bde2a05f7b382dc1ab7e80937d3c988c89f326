@@ -1,0 +1,16 @@
+content/M5dns.md
+  h_df2ebcf7615d4f 35-36,52-53,60-61,71,160-161,166-167
+output
+  h_df2ebcf7615d4f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cabde2a05f7b382dc1ab7e80937d3c988c89f326",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
